@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-31T18:23:30.157Z",
+  "lastUpdated": "2027-01-01T18:43:51.557Z",
   "summary": {
     "totalInvestment": 22010562.59,
-    "currentValue": 24175301.75,
-    "pnl": 2164739.16,
-    "pnlPct": 9.835001,
+    "currentValue": 24147498.43,
+    "pnl": 2136935.84,
+    "pnlPct": 9.708683,
     "positions": 8
   },
   "holdings": [
@@ -12,81 +12,81 @@
       "symbol": "HDFCBANK",
       "quantity": 849,
       "buyPrice": 831,
-      "currentPrice": 847.9,
+      "currentPrice": 842.5,
       "invested": 705519,
-      "currentValue": 719867.1,
-      "pnl": 14348.1,
-      "pnlPct": 2.033694
+      "currentValue": 715282.5,
+      "pnl": 9763.5,
+      "pnlPct": 1.383875
     },
     {
       "symbol": "WIPRO",
       "quantity": 1946,
       "buyPrice": 220.82,
-      "currentPrice": 185.26,
+      "currentPrice": 184,
       "invested": 429715.72,
-      "currentValue": 360515.96,
-      "pnl": -69199.76,
-      "pnlPct": -16.103614
+      "currentValue": 358064,
+      "pnl": -71651.72,
+      "pnlPct": -16.674214
     },
     {
       "symbol": "KOTAKBANK",
       "quantity": 515,
       "buyPrice": 316.2,
-      "currentPrice": 521.7,
+      "currentPrice": 519.1,
       "invested": 162843,
-      "currentValue": 268675.5,
-      "pnl": 105832.5,
-      "pnlPct": 64.990512
+      "currentValue": 267336.5,
+      "pnl": 104493.5,
+      "pnlPct": 64.168248
     },
     {
       "symbol": "RELIANCE",
       "quantity": 1515,
       "buyPrice": 1350,
-      "currentPrice": 1231,
+      "currentPrice": 1230.7,
       "invested": 2045250,
-      "currentValue": 1864965,
-      "pnl": -180285,
-      "pnlPct": -8.814815
+      "currentValue": 1864510.5,
+      "pnl": -180739.5,
+      "pnlPct": -8.837037
     },
     {
       "symbol": "NIPPON INDIA BANKNIFTY ETF",
       "quantity": 13864,
       "buyPrice": 516.67,
-      "currentPrice": 651,
+      "currentPrice": 652.45,
       "invested": 7163112.88,
-      "currentValue": 9025464,
-      "pnl": 1862351.12,
-      "pnlPct": 25.999187
+      "currentValue": 9045566.8,
+      "pnl": 1882453.92,
+      "pnlPct": 26.27983
     },
     {
       "symbol": "ICICI PRUD BSE Mcap Select ETF",
       "quantity": 121745,
       "buyPrice": 17.88,
-      "currentPrice": 19.88,
+      "currentPrice": 19.5,
       "invested": 2176800.6,
-      "currentValue": 2420290.6,
-      "pnl": 243490,
-      "pnlPct": 11.185682
+      "currentValue": 2374027.5,
+      "pnl": 197226.9,
+      "pnlPct": 9.060403
     },
     {
       "symbol": "Nippon India ETF IT",
       "quantity": 71129,
       "buyPrice": 40.26,
-      "currentPrice": 35.71,
+      "currentPrice": 35.62,
       "invested": 2863653.54,
-      "currentValue": 2540016.59,
-      "pnl": -323636.95,
-      "pnlPct": -11.30154
+      "currentValue": 2533614.98,
+      "pnl": -330038.56,
+      "pnlPct": -11.525087
     },
     {
       "symbol": "Nippon India ETF Nifty Midcap 150",
       "quantity": 30197,
       "buyPrice": 214.05,
-      "currentPrice": 231,
+      "currentPrice": 231.45,
       "invested": 6463667.85,
-      "currentValue": 6975507,
-      "pnl": 511839.15,
-      "pnlPct": 7.918711
+      "currentValue": 6989095.65,
+      "pnl": 525427.8,
+      "pnlPct": 8.128942
     }
   ]
 }
